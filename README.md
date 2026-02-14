@@ -18,3 +18,7 @@ View your app in AI Studio: https://ai.studio/apps/drive/1bUuoPkvd9yh7WojIgxHdEt
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## ERP Starter Blueprint
+
+Need a robust oil-manufacturing ERP baseline? See [`erp-starter/README.md`](erp-starter/README.md) for the backend API contract, database schema, KPI dictionary, and scalable infrastructure starter stack.
